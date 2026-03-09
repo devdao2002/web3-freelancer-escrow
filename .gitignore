@@ -1,0 +1,79 @@
+# -----------------------------
+# Rust
+# -----------------------------
+/target/
+**/.rs.bk
+Cargo.lock
+
+# Keep Cargo.lock for applications, ignore for libraries
+#! Cargo.lock
+
+# -----------------------------
+# Anchor
+# -----------------------------
+.anchor/
+dist/
+target/deploy/
+target/idl/
+target/types/
+
+# Anchor test validator
+test-ledger/
+ledger/
+
+# -----------------------------
+# Node / Typescript
+# -----------------------------
+node_modules/
+npm-debug.log
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# build output
+build/
+dist/
+
+# -----------------------------
+# Environment files
+# -----------------------------
+.env
+.env.local
+.env.*.local
+
+# -----------------------------
+# Solana
+# -----------------------------
+.solana/
+solana-test-validator/
+*.log
+
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# IDE
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# Coverage / testing
+# -----------------------------
+coverage/
+.lcov
+
+# -----------------------------
+# Anchor keypairs
+# -----------------------------
+target/deploy/.json
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.swp
+*.tmp
+*.bak
